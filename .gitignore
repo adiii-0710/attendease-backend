@@ -1,0 +1,4 @@
+target/
+.env.local
+src/main/resources/application-local.properties
+.DS_Store
